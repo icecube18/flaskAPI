@@ -1,0 +1,7 @@
+.env
+*.env
+.env.*
+
+.bat
+*.bat
+.bat.*
